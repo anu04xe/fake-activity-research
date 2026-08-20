@@ -1,0 +1,1 @@
+{"trace_id": "human_0426", "label": "human", "generator_family": "real_human", "source_user": "user12", "source_session": "session_5815391283", "window_seconds": 60.0, "events": [{"timestamp": 0.0, "button": "NoButton", "state": "Move", "x": 924.0, "y": 481.0}, {"timestamp": 0.12, "button": "NoButton", "state": "Move", "x": 920.0, "y": 482.0}]}

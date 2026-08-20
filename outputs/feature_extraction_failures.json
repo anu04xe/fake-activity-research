@@ -1,0 +1,12 @@
+[
+  {
+    "trace_id": "human_0426",
+    "file_path": "data/human_windows/human_0426.json",
+    "error": "ValueError: Trace contains fewer than 3 valid points: 2"
+  },
+  {
+    "trace_id": "human_0862",
+    "file_path": "data/human_windows/human_0862.json",
+    "error": "ValueError: Trace contains fewer than 3 valid points: 2"
+  }
+]

@@ -1,0 +1,253 @@
+{
+  "experiment": "Leave-one-generator-family-out evaluation",
+  "total_samples": 2998,
+  "feature_count": 29,
+  "features": [
+    "num_points",
+    "duration",
+    "total_distance",
+    "net_displacement",
+    "path_efficiency",
+    "mean_dt",
+    "std_dt",
+    "min_dt",
+    "max_dt",
+    "mean_speed",
+    "std_speed",
+    "min_speed",
+    "max_speed",
+    "median_speed",
+    "mean_acceleration",
+    "std_acceleration",
+    "max_acceleration",
+    "mean_jerk",
+    "std_jerk",
+    "max_jerk",
+    "mean_angle_change",
+    "std_angle_change",
+    "max_angle_change",
+    "direction_changes",
+    "pause_ratio",
+    "x_range",
+    "y_range",
+    "mean_step_distance",
+    "std_step_distance"
+  ],
+  "folds": {
+    "geometric": {
+      "held_out_generator": "geometric",
+      "training_samples": 2400,
+      "test_samples": 600,
+      "test_human_samples": 300,
+      "test_artificial_samples": 300,
+      "models": {
+        "logistic_regression": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              300,
+              0
+            ],
+            [
+              0,
+              300
+            ]
+          ]
+        },
+        "random_forest": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              300,
+              0
+            ],
+            [
+              0,
+              300
+            ]
+          ]
+        }
+      }
+    },
+    "human_like": {
+      "held_out_generator": "human_like",
+      "training_samples": 2400,
+      "test_samples": 600,
+      "test_human_samples": 300,
+      "test_artificial_samples": 300,
+      "models": {
+        "logistic_regression": {
+          "accuracy": 0.5016666666666667,
+          "precision": 1.0,
+          "recall": 0.0033333333333333335,
+          "f1": 0.006644518272425249,
+          "roc_auc": 0.9933000000000001,
+          "confusion_matrix": [
+            [
+              300,
+              0
+            ],
+            [
+              299,
+              1
+            ]
+          ]
+        },
+        "random_forest": {
+          "accuracy": 0.5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "roc_auc": 0.9966666666666667,
+          "confusion_matrix": [
+            [
+              300,
+              0
+            ],
+            [
+              300,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "linear": {
+      "held_out_generator": "linear",
+      "training_samples": 2400,
+      "test_samples": 600,
+      "test_human_samples": 300,
+      "test_artificial_samples": 300,
+      "models": {
+        "logistic_regression": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              300,
+              0
+            ],
+            [
+              0,
+              300
+            ]
+          ]
+        },
+        "random_forest": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              300,
+              0
+            ],
+            [
+              0,
+              300
+            ]
+          ]
+        }
+      }
+    },
+    "periodic": {
+      "held_out_generator": "periodic",
+      "training_samples": 2400,
+      "test_samples": 600,
+      "test_human_samples": 300,
+      "test_artificial_samples": 300,
+      "models": {
+        "logistic_regression": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              300,
+              0
+            ],
+            [
+              0,
+              300
+            ]
+          ]
+        },
+        "random_forest": {
+          "accuracy": 0.5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              300,
+              0
+            ],
+            [
+              300,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "random_jitter": {
+      "held_out_generator": "random_jitter",
+      "training_samples": 2400,
+      "test_samples": 600,
+      "test_human_samples": 300,
+      "test_artificial_samples": 300,
+      "models": {
+        "logistic_regression": {
+          "accuracy": 0.5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "roc_auc": 0.9967555555555555,
+          "confusion_matrix": [
+            [
+              300,
+              0
+            ],
+            [
+              300,
+              0
+            ]
+          ]
+        },
+        "random_forest": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              300,
+              0
+            ],
+            [
+              0,
+              300
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "window_seconds": 60,
+  "samples_per_class": 300,
+  "screen_width": 1920,
+  "screen_height": 1080,
+  "classes": [
+    "linear",
+    "geometric",
+    "random_jitter",
+    "periodic",
+    "human_like"
+  ]
+}

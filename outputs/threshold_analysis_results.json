@@ -1,0 +1,386 @@
+{
+  "experiment": "Threshold analysis for unseen generator families",
+  "total_samples": 2998,
+  "folds": {
+    "geometric": {
+      "logistic_regression": {
+        "roc_auc": 1.0,
+        "default_threshold": {
+          "threshold": 0.5,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "confusion_matrix": [
+            [
+              300,
+              0
+            ],
+            [
+              0,
+              300
+            ]
+          ]
+        },
+        "best_f1_threshold": {
+          "threshold": 0.9995083525408317,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "confusion_matrix": [
+            [
+              300,
+              0
+            ],
+            [
+              0,
+              300
+            ]
+          ]
+        }
+      },
+      "random_forest": {
+        "roc_auc": 1.0,
+        "default_threshold": {
+          "threshold": 0.5,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "confusion_matrix": [
+            [
+              300,
+              0
+            ],
+            [
+              0,
+              300
+            ]
+          ]
+        },
+        "best_f1_threshold": {
+          "threshold": 0.9066666666666666,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "confusion_matrix": [
+            [
+              300,
+              0
+            ],
+            [
+              0,
+              300
+            ]
+          ]
+        }
+      }
+    },
+    "human_like": {
+      "logistic_regression": {
+        "roc_auc": 0.9933000000000001,
+        "default_threshold": {
+          "threshold": 0.5,
+          "accuracy": 0.5016666666666667,
+          "precision": 1.0,
+          "recall": 0.0033333333333333335,
+          "f1": 0.006644518272425249,
+          "confusion_matrix": [
+            [
+              300,
+              0
+            ],
+            [
+              299,
+              1
+            ]
+          ]
+        },
+        "best_f1_threshold": {
+          "threshold": 0.007548964740958791,
+          "accuracy": 0.965,
+          "precision": 0.9485530546623794,
+          "recall": 0.9833333333333333,
+          "f1": 0.9656301145662848,
+          "confusion_matrix": [
+            [
+              284,
+              16
+            ],
+            [
+              5,
+              295
+            ]
+          ]
+        }
+      },
+      "random_forest": {
+        "roc_auc": 0.9966666666666667,
+        "default_threshold": {
+          "threshold": 0.5,
+          "accuracy": 0.5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "confusion_matrix": [
+            [
+              300,
+              0
+            ],
+            [
+              300,
+              0
+            ]
+          ]
+        },
+        "best_f1_threshold": {
+          "threshold": 0.06666666666666667,
+          "accuracy": 0.9983333333333333,
+          "precision": 0.9966777408637874,
+          "recall": 1.0,
+          "f1": 0.9983361064891847,
+          "confusion_matrix": [
+            [
+              299,
+              1
+            ],
+            [
+              0,
+              300
+            ]
+          ]
+        }
+      }
+    },
+    "linear": {
+      "logistic_regression": {
+        "roc_auc": 1.0,
+        "default_threshold": {
+          "threshold": 0.5,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "confusion_matrix": [
+            [
+              300,
+              0
+            ],
+            [
+              0,
+              300
+            ]
+          ]
+        },
+        "best_f1_threshold": {
+          "threshold": 0.9969257736606248,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "confusion_matrix": [
+            [
+              300,
+              0
+            ],
+            [
+              0,
+              300
+            ]
+          ]
+        }
+      },
+      "random_forest": {
+        "roc_auc": 1.0,
+        "default_threshold": {
+          "threshold": 0.5,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "confusion_matrix": [
+            [
+              300,
+              0
+            ],
+            [
+              0,
+              300
+            ]
+          ]
+        },
+        "best_f1_threshold": {
+          "threshold": 0.7566666666666667,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "confusion_matrix": [
+            [
+              300,
+              0
+            ],
+            [
+              0,
+              300
+            ]
+          ]
+        }
+      }
+    },
+    "periodic": {
+      "logistic_regression": {
+        "roc_auc": 1.0,
+        "default_threshold": {
+          "threshold": 0.5,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "confusion_matrix": [
+            [
+              300,
+              0
+            ],
+            [
+              0,
+              300
+            ]
+          ]
+        },
+        "best_f1_threshold": {
+          "threshold": 1.0,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "confusion_matrix": [
+            [
+              300,
+              0
+            ],
+            [
+              0,
+              300
+            ]
+          ]
+        }
+      },
+      "random_forest": {
+        "roc_auc": 1.0,
+        "default_threshold": {
+          "threshold": 0.5,
+          "accuracy": 0.5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "confusion_matrix": [
+            [
+              300,
+              0
+            ],
+            [
+              300,
+              0
+            ]
+          ]
+        },
+        "best_f1_threshold": {
+          "threshold": 0.20333333333333334,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "confusion_matrix": [
+            [
+              300,
+              0
+            ],
+            [
+              0,
+              300
+            ]
+          ]
+        }
+      }
+    },
+    "random_jitter": {
+      "logistic_regression": {
+        "roc_auc": 0.9967555555555555,
+        "default_threshold": {
+          "threshold": 0.5,
+          "accuracy": 0.5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "confusion_matrix": [
+            [
+              300,
+              0
+            ],
+            [
+              300,
+              0
+            ]
+          ]
+        },
+        "best_f1_threshold": {
+          "threshold": 0.04774163387765054,
+          "accuracy": 0.9966666666666667,
+          "precision": 0.9933774834437086,
+          "recall": 1.0,
+          "f1": 0.9966777408637874,
+          "confusion_matrix": [
+            [
+              298,
+              2
+            ],
+            [
+              0,
+              300
+            ]
+          ]
+        }
+      },
+      "random_forest": {
+        "roc_auc": 1.0,
+        "default_threshold": {
+          "threshold": 0.5,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "confusion_matrix": [
+            [
+              300,
+              0
+            ],
+            [
+              0,
+              300
+            ]
+          ]
+        },
+        "best_f1_threshold": {
+          "threshold": 0.5266666666666666,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "confusion_matrix": [
+            [
+              300,
+              0
+            ],
+            [
+              0,
+              300
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

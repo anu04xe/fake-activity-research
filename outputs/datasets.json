@@ -1,0 +1,15 @@
+[
+  {
+    "name": "Mouse Dynamics Challenge Dataset",
+    "source": "Mouse Dynamics Challenge",
+    "url": "not reported",
+    "task": "Mouse dynamics and behavioral biometric analysis using recorded user interaction sessions.",
+    "data format": "Session/event files containing mouse interaction records.",
+    "number of users if known": "not reported",
+    "number of samples/sessions if known": "not reported",
+    "available labels": "User/session identity may be available; automation labels are not assumed.",
+    "licensing/access restrictions": "Verify original dataset terms before publication.",
+    "relevance to our project": "HIGH: directly contains genuine human mouse interaction trajectories suitable as the human behavior class and for anomaly-model training.",
+    "limitations": "Does not by itself establish a mouse-jiggler or automation class. Automated traces must come from a separately documented source or controlled synthetic generation protocol."
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "source": "Mouse Dynamics Challenge",
+  "split_used": "training_files",
+  "window_seconds": 60.0,
+  "total_human_windows": 1500,
+  "label": "human"
+}

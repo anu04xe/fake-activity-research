@@ -1,0 +1,130 @@
+{
+  "dataset_name": "Mouse Dynamics Challenge",
+  "dataset_directory": "data/Mouse-Dynamics-Challenge",
+  "splits": {
+    "training": {
+      "total_files_found": 65,
+      "files_successfully_read": 65,
+      "unreadable_files": [],
+      "empty_files": 0,
+      "total_event_rows": 2253816,
+      "number_of_users": 10,
+      "user_ids": [
+        "user12",
+        "user15",
+        "user16",
+        "user20",
+        "user21",
+        "user23",
+        "user29",
+        "user35",
+        "user7",
+        "user9"
+      ],
+      "number_of_sessions": 65,
+      "timestamp_columns_detected": [
+        "client timestamp",
+        "record timestamp"
+      ],
+      "event_states": {
+        "Move": 1926971,
+        "Drag": 79393,
+        "Pressed": 75978,
+        "Released": 75978,
+        "Down": 55303,
+        "Up": 40193
+      },
+      "button_values": {
+        "NoButton": 2006364,
+        "Left": 151048,
+        "Scroll": 95496,
+        "Right": 906,
+        "XButton": 2
+      },
+      "schemas_detected": {
+        "record timestamp | client timestamp | button | state | x | y": 65
+      },
+      "data_quality": {
+        "total_missing_values": 0,
+        "duplicate_rows": 17419,
+        "invalid_coordinates": 0
+      },
+      "events_per_file": {
+        "minimum": 13640,
+        "maximum": 83091,
+        "average": 34674.09
+      },
+      "events_per_session": {
+        "minimum": 13640,
+        "maximum": 83091,
+        "average": 34674.09
+      }
+    },
+    "test": {
+      "total_files_found": 1611,
+      "files_successfully_read": 1611,
+      "unreadable_files": [],
+      "empty_files": 0,
+      "total_event_rows": 2356113,
+      "number_of_users": 10,
+      "user_ids": [
+        "user12",
+        "user15",
+        "user16",
+        "user20",
+        "user21",
+        "user23",
+        "user29",
+        "user35",
+        "user7",
+        "user9"
+      ],
+      "number_of_sessions": 1611,
+      "timestamp_columns_detected": [
+        "client timestamp",
+        "record timestamp"
+      ],
+      "event_states": {
+        "Move": 1985099,
+        "Drag": 85613,
+        "Pressed": 103485,
+        "Released": 103483,
+        "Down": 44790,
+        "Up": 33643
+      },
+      "button_values": {
+        "NoButton": 2070712,
+        "Left": 205198,
+        "Scroll": 78433,
+        "Right": 1768,
+        "Middle": 2
+      },
+      "schemas_detected": {
+        "record timestamp | client timestamp | button | state | x | y": 1611
+      },
+      "data_quality": {
+        "total_missing_values": 0,
+        "duplicate_rows": 12091,
+        "invalid_coordinates": 0
+      },
+      "events_per_file": {
+        "minimum": 114,
+        "maximum": 12672,
+        "average": 1462.52
+      },
+      "events_per_session": {
+        "minimum": 114,
+        "maximum": 12672,
+        "average": 1462.52
+      }
+    }
+  },
+  "overall": {
+    "total_session_files": 1676,
+    "total_event_rows": 4609929,
+    "training_users": 10,
+    "test_users": 10,
+    "training_sessions": 65,
+    "test_sessions": 1611
+  }
+}

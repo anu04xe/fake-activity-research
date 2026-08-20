@@ -1,0 +1,132 @@
+{
+  "dataset": {
+    "total_samples": 2998,
+    "training_samples": 2398,
+    "test_samples": 600,
+    "features": [
+      "num_points",
+      "duration",
+      "total_distance",
+      "net_displacement",
+      "path_efficiency",
+      "mean_dt",
+      "std_dt",
+      "min_dt",
+      "max_dt",
+      "mean_speed",
+      "std_speed",
+      "min_speed",
+      "max_speed",
+      "median_speed",
+      "mean_acceleration",
+      "std_acceleration",
+      "max_acceleration",
+      "mean_jerk",
+      "std_jerk",
+      "max_jerk",
+      "mean_angle_change",
+      "std_angle_change",
+      "max_angle_change",
+      "direction_changes",
+      "pause_ratio",
+      "x_range",
+      "y_range",
+      "mean_step_distance",
+      "std_step_distance"
+    ],
+    "random_state": 42,
+    "test_size": 0.2
+  },
+  "models": {
+    "logistic_regression": {
+      "model": "logistic_regression",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "confusion_matrix": [
+        [
+          300,
+          0
+        ],
+        [
+          0,
+          300
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 300.0
+        },
+        "1": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 300.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 600.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 600.0
+        }
+      },
+      "roc_auc": 1.0
+    },
+    "random_forest": {
+      "model": "random_forest",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "confusion_matrix": [
+        [
+          300,
+          0
+        ],
+        [
+          0,
+          300
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 300.0
+        },
+        "1": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 300.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 600.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 600.0
+        }
+      },
+      "roc_auc": 1.0
+    }
+  }
+}

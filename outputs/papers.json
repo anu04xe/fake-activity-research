@@ -1,0 +1,529 @@
+[
+  {
+    "title": "Detecting of Robotic Imitation of Human on-the-Website Activity With Advanced Vector Analysis and Fractional Derivatives",
+    "authors": [
+      "Ivan Malashin",
+      "В С Тынченко",
+      "Andrei Gantimurov",
+      "Vladimir A. Neluyb",
+      "А. С. Бородулин"
+    ],
+    "year": 2024,
+    "abstract": "This paper introduces a novel approach for the detection of automated entities in online environments through the analysis of mouse dynamics. Leveraging fractional derivatives and vector cross products, our methodology scrutinizes the intricate patterns embedded in mouse movements. Fractional derivatives capture the non-integer order dynamics, while vector cross products reveal deviations from expected trajectories. The combination of these advanced mathematical tools offers a unique perspective on distinguishing between human and bot behaviors. We present experimental results showcasing the efficacy of our approach in various scenarios, demonstrating its potential in the realm of cybersecurity and online integrity. Our findings contribute to the evolving landscape of bot detection methodologies, emphasizing the importance of incorporating mathematical rigor in the analysis of digital behavior.",
+    "venue": "IEEE Access",
+    "doi": "https://doi.org/10.1109/access.2024.3391377",
+    "url": "https://doi.org/10.1109/access.2024.3391377",
+    "source": "OpenAlex",
+    "relevance_score": 6.5,
+    "fauxductivity_relevance_score": 62,
+    "matched_relevance_terms": [
+      "bot detection",
+      "bot",
+      "automated",
+      "robotic imitation",
+      "robotic",
+      "mouse movement",
+      "mouse movements",
+      "mouse dynamics"
+    ],
+    "paper_id": "P001"
+  },
+  {
+    "title": "Adaptive Behavioral Authentication for Bot Detection Using ML",
+    "authors": [
+      "M Amshavalli",
+      "S Chandiran",
+      "R Dharshini",
+      "Andrew Solomon"
+    ],
+    "year": 2025,
+    "abstract": "Automatic bots increasingly compromise the security and reliability of online platforms, requiring effective detection mechanisms. This paper proposes a behavioral-based framework to distinguish human users from the bots through the analysis of keystroke dynamics and mouse movement patterns. A dedicated web-based interface was developed to capture real-time interaction data, including writing speeds and cursor trajectories. These features were collected in a structured dataset and used to train machine learning for accurate prediction. Experimental results indicate a high classification accuracy, which shows the framework's capability to identify non-human interactions. The integration of behavioral metrics with machine learning contributes to robust, adaptive bot detection, and enhancing the integrity and security of the digital systems.",
+    "venue": "International Research Journal on Advanced Science Hub",
+    "doi": "https://doi.org/10.47392/irjash.2025.057",
+    "url": "https://doi.org/10.47392/irjash.2025.057",
+    "source": "OpenAlex",
+    "relevance_score": 8.5,
+    "fauxductivity_relevance_score": 46,
+    "matched_relevance_terms": [
+      "bot detection",
+      "bot",
+      "non-human",
+      "mouse movement",
+      "cursor trajectories",
+      "keystroke",
+      "classification",
+      "machine learning"
+    ],
+    "paper_id": "P002"
+  },
+  {
+    "title": "Detection of Advanced Web Bots by Combining Web Logs with Mouse Behavioural Biometrics",
+    "authors": [
+      "Christos Iliou",
+      "Θεόδωρος Κωστούλας",
+      "Theodora Tsikrika",
+      "Vasilios Katos",
+      "Stefanos Vrochidis",
+      "Ioannis Kompatsiaris"
+    ],
+    "year": 2021,
+    "abstract": "Web bots vary in sophistication based on their purpose, ranging from simple automated scripts to advanced web bots that have a browser fingerprint, support the main browser functionalities, and exhibit a humanlike behaviour. Advanced web bots are especially appealing to malicious web bot creators, due to their browserlike fingerprint and humanlike behaviour that reduce their detectability. This work proposes a web bot detection framework that comprises two detection modules: (i) a detection module that utilises web logs, and (ii) a detection module that leverages mouse movements. The framework combines the results of each module in a novel way to capture the different temporal characteristics of the web logs and the mouse movements, as well as the spatial characteristics of the mouse movements. We assess its effectiveness on web bots of two levels of evasiveness: (a) moderate web bots that have a browser fingerprint and (b) advanced web bots that have a browser fingerprint and also exhibit a humanlike behaviour. We show that combining web logs with visitors’ mouse movements is more effective and robust toward detecting advanced web bots that try to evade detection, as opposed to using only one of those approaches.",
+    "venue": "Digital Threats Research and Practice",
+    "doi": "https://doi.org/10.1145/3447815",
+    "url": "https://doi.org/10.1145/3447815",
+    "source": "OpenAlex",
+    "relevance_score": 6.5,
+    "fauxductivity_relevance_score": 44,
+    "matched_relevance_terms": [
+      "bot detection",
+      "bot",
+      "automated",
+      "mouse movement",
+      "mouse movements",
+      "mouse behaviour",
+      "behavioural biometrics"
+    ],
+    "paper_id": "P003"
+  },
+  {
+    "title": "Clustering Web Users by Mouse Movement to Detect Bots and Botnet Attacks",
+    "authors": [
+      "Justin L Morgan"
+    ],
+    "year": 2021,
+    "abstract": "The need for website administrators to efficiently and accurately detect the presence of web bots has shown to be a challenging problem. As the sophistication of modern web bots increases, specifically their ability to more closely mimic the behavior of humans, web bot detection schemes are more quickly becoming obsolete by failing to maintain effectiveness. Though machine learning-based detection schemes have been a successful approach to recent implementations, web bots are able to apply similar machine learning tactics to mimic human users, thus bypassing such detection schemes. This work seeks to address the issue of machine learning based bots bypassing machine learning-based detection schemes, by introducing a novel unsupervised learning approach to cluster users based on behavioral biometrics. The idea is that, by differentiating users based on their behavior, for example how they use the mouse or type on the keyboard, information can be provided for website administrators to make more informed decisions on declaring if a user is a human or a bot. This approach is similar to how modern websites require users to login before browsing their website; which in doing so, website administrators can make informed decisions on declaring if a user is a human or a bot. An added benefit of this approach is that it is a human observational proof (HOP); meaning that it will not inconvenience the user (user friction) with human interactive proofs (HIP) such as CAPTCHA, or with login requirements",
+    "venue": "not reported",
+    "doi": "https://doi.org/10.15368/theses.2021.10",
+    "url": "http://dx.doi.org/10.15368/theses.2021.10",
+    "source": "OpenAlex",
+    "relevance_score": 6.5,
+    "fauxductivity_relevance_score": 44,
+    "matched_relevance_terms": [
+      "bot detection",
+      "detect bots",
+      "bot",
+      "mouse movement",
+      "keyboard",
+      "machine learning",
+      "behavioral biometrics",
+      "clustering"
+    ],
+    "paper_id": "P004"
+  },
+  {
+    "title": "Datasets for bot detection using mouse behavior",
+    "authors": [
+      "Natalia S. Afanaseva",
+      "П. С. Ложников"
+    ],
+    "year": 2024,
+    "abstract": "Bot detection based on the dynamic characteristics of computer mouse cursor movement is considered. The basic dynamic characteristics and 150 additional ones obtained on their basis are presented. Publicly available datasets used to detect bots based on mouse cursor movement characteristics are studied. Selfcreated BOT1 and BOT2 datasets used for system training are described. To confirm the applicability of these data sets, the dimensionality reduction and the distribution comparison of key dynamic characteristics of the sets are performed.",
+    "venue": "Proceedings of Tomsk State University of Control Systems and Radioelectronics",
+    "doi": "https://doi.org/10.21293/1818-0442-2024-27-3-118-124",
+    "url": "https://doi.org/10.21293/1818-0442-2024-27-3-118-124",
+    "source": "OpenAlex",
+    "relevance_score": 8.5,
+    "fauxductivity_relevance_score": 38,
+    "matched_relevance_terms": [
+      "bot detection",
+      "detect bots",
+      "bot",
+      "mouse behavior",
+      "cursor movement"
+    ],
+    "paper_id": "P005"
+  },
+  {
+    "title": "Optimization of Tracking Algorithm on Mouse Movement Monitoring Platform in Medical Testing",
+    "authors": [
+      "Sutrisno Ibrahim",
+      "Rahmat Rohmani",
+      "Joko Hariyono",
+      "Faisal Rahutomo",
+      "Nanang Wiyono",
+      "Ratih Yudhani"
+    ],
+    "year": 2026,
+    "abstract": "Accurate monitoring of mouse behavior in the Elevated Plus Maze (EPM) is essential for anxiety-related biomedical research, yet manual observation is time-consuming, subjective, and prone to human error. This study proposes an optimized automated tracking framework that integrates YOLOv8 detection with tracking methods including an adaptive Kalman Filter and DeepSORT, and compares them with conventional trackers such as CSRT and GOTURN. System performance was evaluated using Intersection over Union (IoU), Center Location Error (CLE), and Frames Per Second (FPS), with the Weighted Scoring Method (WSM) used for overall performance comparison. Experimental results show that the proposed YOLOv8 with adaptive Kalman filtering (frame interval = 5) provides the best balance between accuracy and computational efficiency. The approach achieved an IoU of 0.89 and CLE of 2.34 while increasing processing speed from 10.44 FPS to 22.55 FPS, representing an improvement of approximately 116% compared with the baseline configuration. Despite a slight increase in failure rates, the framework maintained stable real-time tracking performance under laboratory conditions. These results demonstrate that the proposed system improves both tracking efficiency and robustness, offering a reliable automated solution for high-throughput behavioral monitoring. The framework is particularly suitable for laboratory automation environments, supporting more objective behavioral assessment and improved data integrity in preclinical biomedical research.",
+    "venue": "Advance Sustainable Science Engineering and Technology",
+    "doi": "https://doi.org/10.26877/asset.v8i3.2879",
+    "url": "https://doi.org/10.26877/asset.v8i3.2879",
+    "source": "OpenAlex",
+    "relevance_score": 2.5,
+    "fauxductivity_relevance_score": 38,
+    "matched_relevance_terms": [
+      "bot",
+      "automated",
+      "automation",
+      "mouse movement",
+      "mouse behavior"
+    ],
+    "paper_id": "P006"
+  },
+  {
+    "title": "Bot Detection Using Mouse Movements",
+    "authors": [
+      "Natalia S. Afanaseva",
+      "П. С. Ложников"
+    ],
+    "year": 2023,
+    "abstract": "Researching bot attacks and creating possible ways to combat them is a new direction of research in the information security. Bot detection can become an important part of trusted interaction technology, as the relevance of such attacks is constantly increasing. Bots automate processes, simplify interaction with various services and help the user in solving various tasks. However, among the many useful bots, there are also bad bots that negatively impact users and organizations.This article discusses the advantages of detecting bots using mouse dynamics. An analysis of existing methods for identifying bots is carried out. Publicly available datasets that can be used to identify bots through mouse cursor movement patterns are reviewed.",
+    "venue": "not reported",
+    "doi": "https://doi.org/10.1109/dynamics60586.2023.10349640",
+    "url": "http://dx.doi.org/10.1109/dynamics60586.2023.10349640",
+    "source": "OpenAlex",
+    "relevance_score": 10.5,
+    "fauxductivity_relevance_score": 36,
+    "matched_relevance_terms": [
+      "bot detection",
+      "bot",
+      "mouse movement",
+      "mouse movements",
+      "mouse dynamics",
+      "cursor movement"
+    ],
+    "paper_id": "P007"
+  },
+  {
+    "title": "BeCAPTCHA-Mouse: Synthetic mouse trajectories and improved bot detection",
+    "authors": [
+      "Alejandro Acien",
+      "Aythami Morales",
+      "Julián Fiérrez",
+      "Rubén Vera-Rodríguez"
+    ],
+    "year": 2022,
+    "abstract": "not reported",
+    "venue": "Pattern Recognition",
+    "doi": "https://doi.org/10.1016/j.patcog.2022.108643",
+    "url": "https://doi.org/10.1016/j.patcog.2022.108643",
+    "source": "OpenAlex",
+    "relevance_score": 4.5,
+    "fauxductivity_relevance_score": 34,
+    "matched_relevance_terms": [
+      "bot detection",
+      "bot",
+      "synthetic",
+      "mouse trajectories"
+    ],
+    "paper_id": "P008"
+  },
+  {
+    "title": "An interpretable machine learning approach to multimodal stress detection in a simulated office environment",
+    "authors": [
+      "Mara Naegelin",
+      "Raphael P. Weibel",
+      "Jasmine I. Kerr",
+      "Victor R. Schinazi",
+      "Roberto La Marca",
+      "Florian von Wangenheim",
+      "Christoph Höelscher",
+      "Andrea Ferrario"
+    ],
+    "year": 2023,
+    "abstract": "BACKGROUND AND OBJECTIVE: Work-related stress affects a large part of today's workforce and is known to have detrimental effects on physical and mental health. Continuous and unobtrusive stress detection may help prevent and reduce stress by providing personalised feedback and allowing for the development of just-in-time adaptive health interventions for stress management. Previous studies on stress detection in work environments have often struggled to adequately reflect real-world conditions in controlled laboratory experiments. To close this gap, in this paper, we present a machine learning methodology for stress detection based on multimodal data collected from unobtrusive sources in an experiment simulating a realistic group office environment (N=90). METHODS: We derive mouse, keyboard and heart rate variability features to detect three levels of perceived stress, valence and arousal with support vector machines, random forests and gradient boosting models using 10-fold cross-validation. We interpret the contributions of features to the model predictions with SHapley Additive exPlanations (SHAP) value plots. RESULTS: The gradient boosting models based on mouse and keyboard features obtained the highest average F1 scores of 0.625, 0.631 and 0.775 for the multiclass prediction of perceived stress, arousal and valence, respectively. Our results indicate that the combination of mouse and keyboard features may be better suited to detect stress in office environments than heart rate variability, despite physiological signal-based stress detection being more established in theory and research. The analysis of SHAP value plots shows that specific mouse movement and typing behaviours may characterise different levels of stress. CONCLUSIONS: Our study fills different methodological gaps in the research on the automated detection of stress in office environments, such as approximating real-life conditions in a laboratory and combining physiological and behavioural data sources. Implications for field studies on personalised, interpretable ML-based systems for the real-time detection of stress in real office environments are also discussed.",
+    "venue": "Journal of Biomedical Informatics",
+    "doi": "https://doi.org/10.1016/j.jbi.2023.104299",
+    "url": "https://doi.org/10.1016/j.jbi.2023.104299",
+    "source": "OpenAlex",
+    "relevance_score": 2.5,
+    "fauxductivity_relevance_score": 34,
+    "matched_relevance_terms": [
+      "automated",
+      "simulated",
+      "mouse movement",
+      "keyboard",
+      "typing",
+      "machine learning"
+    ],
+    "paper_id": "P009"
+  },
+  {
+    "title": "The Roles and Modes of Human Interactions with Automated Machine Learning Systems",
+    "authors": [
+      "Thanh Tung Khuat",
+      "David Jacob Kedziora",
+      "Bogdan Gabryś"
+    ],
+    "year": 2022,
+    "abstract": "As automated machine learning (AutoML) systems continue to progress in both sophistication and performance, it becomes important to understand the `how' and `why' of human-computer interaction (HCI) within these frameworks, both current and expected. Such a discussion is necessary for optimal system design, leveraging advanced data-processing capabilities to support decision-making involving humans, but it is also key to identifying the opportunities and risks presented by ever-increasing levels of machine autonomy. Within this context, we focus on the following questions: (i) How does HCI currently look like for state-of-the-art AutoML algorithms, especially during the stages of development, deployment, and maintenance? (ii) Do the expectations of HCI within AutoML frameworks vary for different types of users and stakeholders? (iii) How can HCI be managed so that AutoML solutions acquire human trust and broad acceptance? (iv) As AutoML systems become more autonomous and capable of learning from complex open-ended environments, will the fundamental nature of HCI evolve? To consider these questions, we project existing literature in HCI into the space of AutoML; this connection has, to date, largely been unexplored. In so doing, we review topics including user-interface design, human-bias mitigation, and trust in artificial intelligence (AI). Additionally, to rigorously gauge the future of HCI, we contemplate how AutoML may manifest in effectively open-ended environments. This discussion necessarily reviews projected developmental pathways for AutoML, such as the incorporation of reasoning, although the focus remains on how and why HCI may occur in such a framework rather than on any implementational details. Ultimately, this review serves to identify key research directions aimed at better facilitating the roles and modes of human interactions with both current and future AutoML systems.",
+    "venue": "arXiv (Cornell University)",
+    "doi": "https://doi.org/10.48550/arxiv.2205.04139",
+    "url": "http://arxiv.org/abs/2205.04139",
+    "source": "OpenAlex",
+    "relevance_score": 2,
+    "fauxductivity_relevance_score": 30,
+    "matched_relevance_terms": [
+      "bot",
+      "automated",
+      "human-computer interaction",
+      "computer interaction",
+      "machine learning"
+    ],
+    "paper_id": "P010"
+  },
+  {
+    "title": "Elderly Fall Detection Systems: A Literature Survey",
+    "authors": [
+      "Xueyi Wang",
+      "Joshua Ellul",
+      "George Azzopardi"
+    ],
+    "year": 2020,
+    "abstract": "Falling is among the most damaging event elderly people may experience. With the ever-growing aging population, there is an urgent need for the development of fall detection systems. Thanks to the rapid development of sensor networks and the Internet of Things (IoT), human-computer interaction using sensor fusion has been regarded as an effective method to address the problem of fall detection. In this paper, we provide a literature survey of work conducted on elderly fall detection using sensor networks and IoT. Although there are various existing studies which focus on the fall detection with individual sensors, such as wearable ones and depth cameras, the performance of these systems are still not satisfying as they suffer mostly from high false alarms. Literature shows that fusing the signals of different sensors could result in higher accuracy and lower false alarms, while improving the robustness of such systems. We approach this survey from different perspectives, including data collection, data transmission, sensor fusion, data analysis, security, and privacy. We also review the benchmark data sets available that have been used to quantify the performance of the proposed methods. The survey is meant to provide researchers in the field of elderly fall detection using sensor networks with a summary of progress achieved up to date and to identify areas where further effort would be beneficial.",
+    "venue": "Frontiers in Robotics and AI",
+    "doi": "https://doi.org/10.3389/frobt.2020.00071",
+    "url": "https://doi.org/10.3389/frobt.2020.00071",
+    "source": "OpenAlex",
+    "relevance_score": 2,
+    "fauxductivity_relevance_score": 28,
+    "matched_relevance_terms": [
+      "bot",
+      "robotic",
+      "human-computer interaction",
+      "computer interaction"
+    ],
+    "paper_id": "P011"
+  },
+  {
+    "title": "An efficient user verification system via mouse movements",
+    "authors": [
+      "Nan Zheng",
+      "Aaron Paloski",
+      "Haining Wang"
+    ],
+    "year": 2011,
+    "abstract": "Biometric authentication verifies a user based on its inherent, unique characteristics --- who you are. In addition to physiological biometrics, behavioral biometrics has proven very useful in authenticating a user. Mouse dynamics, with their unique patterns of mouse movements, is one such behavioral biometric. In this paper, we present a user verification system using mouse dynamics, which is both accurate and efficient enough for future usage. The key feature of our system lies in using much more fine-grained (point-by-point) angle-based metrics of mouse movements for user verification. These new metrics are relatively unique from person to person and independent of the computing platform. Moreover, we utilize support vector machines (SVMs) for accurate and fast classification. Our technique is robust across different operating platforms, and no specialized hardware is required. The efficacy of our approach is validated through a series of experiments. Our experimental results show that the proposed system can verify a user in an accurate and timely manner, and induced system overhead is minor.",
+    "venue": "not reported",
+    "doi": "https://doi.org/10.1145/2046707.2046725",
+    "url": "https://doi.org/10.1145/2046707.2046725",
+    "source": "OpenAlex",
+    "relevance_score": 6.5,
+    "fauxductivity_relevance_score": 26,
+    "matched_relevance_terms": [
+      "bot",
+      "mouse movement",
+      "mouse movements",
+      "mouse dynamics",
+      "classification",
+      "behavioral biometrics"
+    ],
+    "paper_id": "P012"
+  },
+  {
+    "title": "User Authentication Through Mouse Dynamics",
+    "authors": [
+      "Chao Shen",
+      "Zhongmin Cai",
+      "Xiaohong Guan",
+      "Youtian Du",
+      "Roy A. Maxion"
+    ],
+    "year": 2012,
+    "abstract": "Behavior-based user authentication with pointing devices, such as mice or touchpads, has been gaining attention. As an emerging behavioral biometric, mouse dynamics aims to address the authentication problem by verifying computer users on the basis of their mouse operating styles. This paper presents a simple and efficient user authentication approach based on a fixed mouse-operation task. For each sample of the mouse-operation task, both traditional holistic features and newly defined procedural features are extracted for accurate and fine-grained characterization of a user's unique mouse behavior. Distance-measurement and eigenspace-transformation techniques are applied to obtain feature components for efficiently representing the original mouse feature space. Then a one-class learning algorithm is employed in the distance-based feature eigenspace for the authentication task. The approach is evaluated on a dataset of 5550 mouse-operation samples from 37 subjects. Extensive experimental results are included to demonstrate the efficacy of the proposed approach, which achieves a false-acceptance rate of 8.74%, and a false-rejection rate of 7.69% with a corresponding authentication time of 11.8 seconds. Two additional experiments are provided to compare the current approach with other approaches in the literature. Our dataset is publicly available to facilitate future research.",
+    "venue": "IEEE Transactions on Information Forensics and Security",
+    "doi": "https://doi.org/10.1109/tifs.2012.2223677",
+    "url": "https://doi.org/10.1109/tifs.2012.2223677",
+    "source": "OpenAlex",
+    "relevance_score": 4.5,
+    "fauxductivity_relevance_score": 20,
+    "matched_relevance_terms": [
+      "bot",
+      "mouse dynamics",
+      "mouse behavior",
+      "one-class"
+    ],
+    "paper_id": "P013"
+  },
+  {
+    "title": "Similarity between vowels influences response execution in word identification",
+    "authors": [
+      "Jason D. Zevin",
+      "Thomas A. Farmer"
+    ],
+    "year": 2008,
+    "abstract": "Speech categories vary in their similarity to one another, with consequences for phenomena ranging from patterns of confusability under noisy listening conditions to phonological representations. Studies of inter-category similarity are typically conducted by studying error rates in noise, or by using metalinguistic similarity judgments. Here, we exploited the continuous and non-ballistic properties of computer mouse movements to investigate, in a fine-grained manner, the inter-category similarity of speech sounds. Participants listened to recordings of naturally produced words (”pin, ” ”pen, ” and ”pan”) and used a computer mouse to select the matching stimulus from an array of two pictures. The same participants also performed a dissimilarity judgment task. Both tasks revealed evidence for graded effects of inter-category similarity, albeit in the context of strongly categorical classification. Multidimensional scaling of mean dissimilarity judgments revealed a very tight distribution of stimuli from the same category in perceptual space and, at a larger scale, differences between pairs of categories in their similarity to one another. Although accuracy in the word identification task was nearly perfect, arm-movement dynamics revealed attraction toward the alternative response, scaled in magnitude to the perceived similarity of the two categories.",
+    "venue": "not reported",
+    "doi": "https://doi.org/10.21437/interspeech.2008-532",
+    "url": "https://doi.org/10.21437/interspeech.2008-532",
+    "source": "OpenAlex",
+    "relevance_score": 4.5,
+    "fauxductivity_relevance_score": 20,
+    "matched_relevance_terms": [
+      "bot",
+      "mouse movement",
+      "mouse movements",
+      "classification"
+    ],
+    "paper_id": "P014"
+  },
+  {
+    "title": "Deep Learning-based Human Pose Estimation: A Survey",
+    "authors": [
+      "Ce Zheng",
+      "Wenhan Wu",
+      "Chen Chen",
+      "Taojiannan Yang",
+      "Sijie Zhu",
+      "Ju Shen",
+      "Nasser Kehtarnavaz",
+      "Mubarak Shah"
+    ],
+    "year": 2023,
+    "abstract": "Human pose estimation aims to locate the human body parts and build human body representation (e.g., body skeleton) from input data such as images and videos. It has drawn increasing attention during the past decade and has been utilized in a wide range of applications including human-computer interaction, motion analysis, augmented reality, and virtual reality. Although the recently developed deep learning-based solutions have achieved high performance in human pose estimation, there still remain challenges due to insufficient training data, depth ambiguities, and occlusion. The goal of this survey article is to provide a comprehensive review of recent deep learning-based solutions for both 2D and 3D pose estimation via a systematic analysis and comparison of these solutions based on their input data and inference procedures. More than 260 research papers since 2014 are covered in this survey. Furthermore, 2D and 3D human pose estimation datasets and evaluation metrics are included. Quantitative performance comparisons of the reviewed methods on popular datasets are summarized and discussed. Finally, the challenges involved, applications, and future research directions are concluded. A regularly updated project page is provided: https://github.com/zczcwh/DL-HPE .",
+    "venue": "ACM Computing Surveys",
+    "doi": "https://doi.org/10.1145/3603618",
+    "url": "https://doi.org/10.1145/3603618",
+    "source": "OpenAlex",
+    "relevance_score": 2,
+    "fauxductivity_relevance_score": 20,
+    "matched_relevance_terms": [
+      "bot",
+      "human-computer interaction",
+      "computer interaction",
+      "deep learning"
+    ],
+    "paper_id": "P015"
+  },
+  {
+    "title": "Human-computer interactions with farm animals—enhancing welfare through precision livestock farming and artificial intelligence",
+    "authors": [
+      "Suresh Neethirajan",
+      "Stacey D. Scott",
+      "Clara Mancini",
+      "Xavier Boivin",
+      "Elizabeth B. Strand"
+    ],
+    "year": 2024,
+    "abstract": "While user-centered design approaches stemming from the human-computer interaction (HCI) field have notably improved the welfare of companion, service, and zoo animals, their application in farm animal settings remains limited. This shortfall has catalyzed the emergence of animal-computer interaction (ACI), a discipline extending technology's reach to a multispecies user base involving both animals and humans. Despite significant strides in other sectors, the adaptation of HCI and ACI (collectively HACI) to farm animal welfare-particularly for dairy cows, swine, and poultry-lags behind. Our paper explores the potential of HACI within precision livestock farming (PLF) and artificial intelligence (AI) to enhance individual animal welfare and address the unique challenges within these settings. It underscores the necessity of transitioning from productivity-focused to animal-centered farming methods, advocating for a paradigm shift that emphasizes welfare as integral to sustainable farming practices. Emphasizing the 'One Welfare' approach, this discussion highlights how integrating animal-centered technologies not only benefits farm animal health, productivity, and overall well-being but also aligns with broader societal, environmental, and economic benefits, considering the pressures farmers face. This perspective is based on insights from a one-day workshop held on June 24, 2024, which focused on advancing HACI technologies for farm animal welfare.",
+    "venue": "Frontiers in Veterinary Science",
+    "doi": "https://doi.org/10.3389/fvets.2024.1490851",
+    "url": "https://doi.org/10.3389/fvets.2024.1490851",
+    "source": "OpenAlex",
+    "relevance_score": 2,
+    "fauxductivity_relevance_score": 18,
+    "matched_relevance_terms": [
+      "bot",
+      "human-computer interaction",
+      "computer interaction"
+    ],
+    "paper_id": "P016"
+  },
+  {
+    "title": "Fusion of eye movement and mouse dynamics for reliable behavioral biometrics",
+    "authors": [
+      "Paweł Kasprowski",
+      "Katarzyna Harȩżlak"
+    ],
+    "year": 2016,
+    "abstract": "This paper presents the first attempt to fuse two different kinds of behavioral biometrics: mouse dynamics and eye movement biometrics. Mouse dynamics were collected without any special equipment, while an affordable The Eye Tribe eye tracker was used to gather eye movement data at a frequency of 30 Hz, which is also potentially possible using a common web camera. We showed that a fusion of these techniques is quite natural and it is easy to prepare an experiment that collects both traits simultaneously. Moreover, the fusion of information from both signals gave 6.8 % equal error rate and 92.9 % accuracy for relatively short registration time (20 s on average). Achieving such results were possible using dissimilarity matrices based on dynamic time warping distance.",
+    "venue": "Pattern Analysis and Applications",
+    "doi": "https://doi.org/10.1007/s10044-016-0568-5",
+    "url": "https://doi.org/10.1007/s10044-016-0568-5",
+    "source": "OpenAlex",
+    "relevance_score": 4.5,
+    "fauxductivity_relevance_score": 16,
+    "matched_relevance_terms": [
+      "bot",
+      "mouse dynamics",
+      "behavioral biometrics"
+    ],
+    "paper_id": "P017"
+  },
+  {
+    "title": "Detection of mild cognitive impairment based on mouse movement data of trail making test",
+    "authors": [
+      "Gergely Hanczár",
+      "Erika Griechisch",
+      "Nóra Ovád",
+      "Olivér Máté Törteli",
+      "Gábor Tóth",
+      "Dávid Hanák",
+      "Balázs Vértes",
+      "András Horváth",
+      "Anita Kamondi"
+    ],
+    "year": 2022,
+    "abstract": "Mild cognitive impairment (MCI) has 10%–20% prevalence in the population above the age of 65, and a significant portion of these people will go on to develop dementia later in their lives. However, if MCI is detected early, preventative measures can be taken to delay the onset of severe symptoms. Current diagnostic methods for MCI are not suitable for regular wide-scale screening. Advances in machine learning algorithms in combination with digital movement data offer rich possibilities for automated MCI detection. This paper introduces a machine learning model that effectively predicts MCI based on only a few seconds of computer mouse movement. To our knowledge, studies directly comparable to ours have not been done before. On a dataset of 70 participants, we demonstrated 80% accuracy in distinguishing healthy controls from patients with MCI. This gives an opportunity to develop a cost-efficient and easy-to-use screening method that could aid the work of healthcare professionals.",
+    "venue": "Informatics in Medicine Unlocked",
+    "doi": "https://doi.org/10.1016/j.imu.2022.101120",
+    "url": "https://doi.org/10.1016/j.imu.2022.101120",
+    "source": "OpenAlex",
+    "relevance_score": 4.5,
+    "fauxductivity_relevance_score": 16,
+    "matched_relevance_terms": [
+      "automated",
+      "mouse movement",
+      "machine learning"
+    ],
+    "paper_id": "P018"
+  },
+  {
+    "title": "Biometric Authentication Using Mouse Gesture Dynamics",
+    "authors": [
+      "Bassam Sayed",
+      "Issa Traoré",
+      "Isaac Woungang",
+      "Mohammad S. Obaidat"
+    ],
+    "year": 2013,
+    "abstract": "The mouse dynamics biometric is a behavioral biometric technology that extracts and analyzes the movement characteristics of the mouse input device when a computer user interacts with a graphical user interface for identification purposes. Most of the existing studies on mouse dynamics analysis have targeted primarily continuous authentication or user reauthentication for which promising results have been achieved. Static authentication (at login time) using mouse dynamics, however, appears to face some challenges due to the limited amount of data that can reasonably be captured during such a process. In this paper, we present a new mouse dynamics analysis framework that uses mouse gesture dynamics for static authentication. The captured gestures are analyzed using a learning vector quantization neural network classifier. We conduct an experimental evaluation of our framework with 39 users, in which we achieve a false acceptance ratio of 5.26% and a false rejection ratio of 4.59% when four gestures were combined, with a test session length of 26.9 s. This is an improvement both in the accuracy and validation sample, compared to the existing mouse dynamics approaches that could be considered adequate for static authentication. Furthermore, to our knowledge, our work is the first to present a relatively accurate static authentication scheme based on mouse gesture dynamics.",
+    "venue": "IEEE Systems Journal",
+    "doi": "https://doi.org/10.1109/jsyst.2012.2221932",
+    "url": "https://doi.org/10.1109/jsyst.2012.2221932",
+    "source": "OpenAlex",
+    "relevance_score": 2.5,
+    "fauxductivity_relevance_score": 14,
+    "matched_relevance_terms": [
+      "bot",
+      "mouse dynamics"
+    ],
+    "paper_id": "P019"
+  },
+  {
+    "title": "Sensing What Surveys Miss: Understanding and Personalizing Proactive LLM Support by User Modeling",
+    "authors": [
+      "Ailin Liu",
+      "Yesmine Karoui",
+      "Fiona Draxler",
+      "Frauke Kreuter",
+      "Francesco Chiossi"
+    ],
+    "year": 2026,
+    "abstract": "Difficulty spillover and suboptimal help-seeking challenge the sequential, knowledge-intensive nature of digital tasks. In online surveys, tough questions can drain mental energy and hurt performance on later questions, while users often fail to recognize when they need assistance or may satisfy, lacking motivation to seek help. We developed a proactive, adaptive system using electrodermal activity and mouse movement to predict when respondents need support. Personalized classifiers with a rule-based threshold adaptation trigger timely LLM-based clarifications and explanations. In a within-subjects study (N=32), aligned-adaptive timing was compared to misaligned-adaptive and random-adaptive controls. Aligned-adaptive assistance improved response accuracy by 21%, reduced false negative rates from 50.9% to 22.9%, and improved perceived efficiency, dependability, and benevolence. Properly timed interventions prevent cascades of degraded responses, showing that aligning support with cognitive states improves both the outcomes and the user experience. This enables more effective, personalized large language model (LLM) support in survey-based research.",
+    "venue": "not reported",
+    "doi": "https://doi.org/10.1145/3772318.3791191",
+    "url": "https://doi.org/10.1145/3772318.3791191",
+    "source": "OpenAlex",
+    "relevance_score": 2.5,
+    "fauxductivity_relevance_score": 14,
+    "matched_relevance_terms": [
+      "bot",
+      "mouse movement"
+    ],
+    "paper_id": "P020"
+  },
+  {
+    "title": "A multimodal dataset for understanding the impact of mobile phones on remote online virtual education",
+    "authors": [
+      "Roberto Daza",
+      "Álvaro Becerra",
+      "Ruth Cobos",
+      "Julián Fiérrez",
+      "Aythami Morales"
+    ],
+    "year": 2025,
+    "abstract": "This work presents the IMPROVE dataset, a multimodal resource designed to evaluate the effects of mobile phone usage on learners during online education. It includes behavioral, biometric, physiological, and academic performance data collected from 120 learners divided into three groups with different levels of phone interaction, enabling the analysis of the impact of mobile phone usage and related phenomena such as nomophobia. A setup involving 16 synchronized sensors-including EEG, eye tracking, video cameras, smartwatches, and keystroke dynamics-was used to monitor learner activity during 30-minute sessions involving educational videos, document reading, and multiple-choice tests. Mobile phone usage events, including both controlled interventions and uncontrolled interactions, were labeled by supervisors and refined through a semi-supervised re-labeling process. Technical validation confirmed signal quality, and statistical analyses revealed biometric changes associated with phone usage. The dataset is publicly available for research through GitHub and Science Data Bank, with synchronized recordings from three platforms (edBB, edX, and LOGGE), provided in standard formats (.csv, .mp4, .wav, and .tsv), and accompanied by a detailed guide.",
+    "venue": "Scientific Data",
+    "doi": "https://doi.org/10.1038/s41597-025-05681-7",
+    "url": "https://doi.org/10.1038/s41597-025-05681-7",
+    "source": "OpenAlex",
+    "relevance_score": 2,
+    "fauxductivity_relevance_score": 14,
+    "matched_relevance_terms": [
+      "bot",
+      "keystroke"
+    ],
+    "paper_id": "P021"
+  }
+]
